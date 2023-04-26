@@ -14,6 +14,6 @@ Q: In my command line console I constantly see lines like this: 'control_v11e_sd
 A: It's not a bug, it's a feature of ControlNet API. Whenever you request the list of available models, they print them out into the console. Don't ask why.
 
 Q: I got an error "'Table' object is not callable" in the Work Item info.
-A: Most likely you didn't put the --api key to the bat-file, or didn't use it to run A1111. It's an API error. Also, check if the url and the port are correct.
+A: Most likely you didn't put the --api key to the bat-file, or didn't use it to run A1111. It's an API error. Also, check if the url and the port are correct. If the error persists, try to reinstall Automatic with the right Python (3.10). One user reported that he got this message while on Python 3.9.
 
 
