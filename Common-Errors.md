@@ -13,7 +13,7 @@ A: If it's a single line, than most likely you got a short network interruption,
 If these lines are constantly spamming into the console, you forgot to start your Automatic1111 up with the --api key.
 
 ***
-_Q: The error in the Work Item Info says: "'_pdg.WorkItem' object has no attribute 'addOutpuFile'"._
+_Q: The error in the Work Item Info says: 'pdg.WorkItem object has no attribute addOutpuFile'._
 
 A: It's due to the Houdini version. Install Houdini 19.5
 
