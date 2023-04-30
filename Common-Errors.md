@@ -1,6 +1,11 @@
 Here you can find known errors and possible solutions to them.
 
 ***
+_Q: I'm on Houdini 19 (18.5, 18) and got error..._
+
+A: The toolset only works in Houdini 19.5. 
+
+***
 _Q: There are no messages in the CMD-line console, but an SD Switch Model or SD Dream node shows red circles instead of green task._
 
 A: You can dive inside the node, find the topmost node with the red circles, right click on any of those circles and choose Work Item info. There you can find a more descriptive text. Search for it in this document.
