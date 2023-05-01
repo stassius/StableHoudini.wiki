@@ -41,3 +41,8 @@ A: It's a bug in A1111 API. You need to pull a fix as it's described here: https
 _Q: I get an error when using ControlNet: TypeError: Object of type ControlMode is not JSON serializable._
 
 A: Most likely you're on an old version of ControlNet. Update the extension.
+
+***
+_Q: I got the error when using ControlNet in command line console: `AttributeError: str object has no attribute enabled`_
+
+A: It's a bug in ControlNet api. In image2image put as many ControlNets to your SD Dream, as there are set up in A1111 settings.
