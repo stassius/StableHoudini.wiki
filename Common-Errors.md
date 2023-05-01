@@ -45,4 +45,4 @@ A: Most likely you're on an old version of ControlNet. Update the extension.
 ***
 _Q: I got the error when using ControlNet in command line console: `AttributeError: str object has no attribute enabled`_
 
-A: It's a bug in ControlNet api. In image2image put as many ControlNets to your SD Dream, as there are set up in A1111 settings.
+A: It's a bug in ControlNet api. In image2image put as many ControlNets to your SD Dream, as there are set up in A1111 settings. The bug was fixed in the A1111 update from 01.05.2023, so update Automatic and ControlNet.
