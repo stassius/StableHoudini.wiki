@@ -48,6 +48,7 @@ _Q: I got the error when using ControlNet in command line console: `AttributeErr
 A: It's a bug in ControlNet api. In image2image put as many ControlNets to your SD Dream, as there are set up in A1111 settings. The bug was fixed in the A1111 update from 01.05.2023, so update Automatic and ControlNet.
 
 ***
-_Q: Got an unexpected argument "Pixel perfect"._
+_Q: `ControlNet Got an unexpected (keyword) argument ...`_
 
 A: Update the ControlNet extension.
+
