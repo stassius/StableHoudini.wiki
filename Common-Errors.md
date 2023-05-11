@@ -52,3 +52,7 @@ _Q: `ControlNet Got an unexpected (keyword) argument ...`_
 
 A: Update the ControlNet extension.
 
+***
+_Q: When opening a Houdini project after update I got errors like this: 'Skipping unrecognized parameter...'_
+
+A: Those are not errors. Houdini just warns you that since the last time you saved the project, the assets UI has changed. You can ignore these messages.
