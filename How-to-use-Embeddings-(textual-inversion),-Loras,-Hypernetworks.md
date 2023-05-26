@@ -5,9 +5,12 @@ Lora and Hypernetwork are additional weights used to finetune your checkpoint. Y
 You can train embeddings, loras or hypernetworks yourself, or you can download them on https://civitai.com/, where there are a lot of ready to use extra-networks from the community.
 
 When you trained or downloaded embedding, Lora or Hypernetwork, put them in the corresponding folder in A1111 installation directory:
-webui/Embeddings
-webui/Models/Hypernetworks
-webui/Models/Lora
+
+_webui/Embeddings_
+
+_webui/Models/Hypernetworks_
+
+_webui/Models/Lora_
 
 After that open the Webui in browser, press the red icon under the "Generate" button. It will open the list of available extra-networks.
 
