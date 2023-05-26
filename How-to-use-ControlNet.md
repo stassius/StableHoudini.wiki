@@ -1,11 +1,21 @@
 ## What is ControlNet?
 ControlNet is the best way to control your generation. It can influence composition, character pose, face expression, colors, style and so on.
-In Stable Houdini you can use more than 20 different ControlNet models, including the standard ControlNet 1.1 models and t2i adapter models from Tenscent.
+In Stable Houdini you can use more than 20 different ControlNet models, including the standard ControlNet 1.1 models and t2i adapter models from Tencent.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/481f32cc-0546-4163-b71d-dc1bc62bc17a)
 
 ## How to setup ControlNet?
-Before the first Use, you should download ControlNet models and put them in the right folder.
+In browser webui go to Extensions, Available. Press the "Load from" button. Find and install sd-webui-controlnet from this list. After that go to the Installed tab and press the "Apply and restart UI" button. Before the first Use, you should download ControlNet models and put them in the right folder.
+
+Official ControlNet models:
+
+https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main
+
+Tencent t2i adapter models:
+
+https://huggingface.co/TencentARC/T2I-Adapter/tree/main/models
+
+They should go to the `stable-diffusion-webui\extensions\sd-webui-controlnet\models` folder. Only put .pth files there.
 
 Next go to the Settings tab of your Webui, find ControlNet and tick the "Do not append detectmap to output" checkbox. Also choose the number of ControlNets you want to use simultaneously.
 
