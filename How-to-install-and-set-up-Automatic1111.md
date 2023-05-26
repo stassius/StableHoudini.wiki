@@ -14,4 +14,4 @@ I advice to install it on SSD drive with at least 100 Gb of free space.
 In order for it to work you need to edit file called `webui-user.bat` (or .sh on Mac and Linux).
 Add `--api` key to the Commandline args, like this: ```set COMMANDLINE_ARGS= --api --theme=dark  --opt-sdp-attention```
 Save the file and start webui with this file only! After that Houdini will be able to communicate with it.
-
+Also you will need to install and set up the ControlNet extension.
