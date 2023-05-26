@@ -1,15 +1,20 @@
+## What is ControlNet?
 ControlNet is the best way to control your generation. It can influence composition, character pose, face expression, colors, style and so on.
 In Stable Houdini you can use more than 20 different ControlNet models, including the standard ControlNet 1.1 models and t2i adapter models from Tenscent.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/481f32cc-0546-4163-b71d-dc1bc62bc17a)
 
+## How to setup ControlNet?
 Before the first Use, you should download ControlNet models and put them in the right folder.
 
 Next go to the Settings tab of your Webui, find ControlNet and tick the "Do not append detectmap to output" checkbox. Also choose the number of ControlNets you want to use simultaneously.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/98206b2c-f591-403d-a7b1-30fb77e80584)
 
-After that you're good to go. In SD Dream node go to the ControlNet tab and add as many ControlNets as your chosen limit allows.
+After that you're good to go. 
+
+## How to use ControlNet in Stable Houdini?
+In SD Dream node go to the ControlNet tab and add as many ControlNets as your chosen limit allows.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/f14c9d73-c420-4394-86ed-06af89225a03)
 
@@ -38,5 +43,6 @@ When you select any preprocessor, a new set of parameters appear.
 
 **Threshold A and B** are a bit trickier. For different preprocessors they mean different things. It's better to experiment with them in Browser or in the designated SD Preprocessor node to understand how they work.
 
+## Read more
 The most comprehensive list of available models could be found here: 
 https://github.com/lllyasviel/ControlNet-v1-1-nightly
