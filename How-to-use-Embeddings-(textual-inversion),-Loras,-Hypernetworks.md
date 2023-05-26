@@ -17,7 +17,7 @@ Choose the right folder and press "Refresh". After that it will be added to the 
 
 For Embeddings syntax is simple - just put the filename without extension and you're good to go.
 
-For Loras and Hypernetworks it's a bit more interesting. The syntax is as follows: <lora:name:1>, <hypernet:name:1>. Name is the name of your file without extension. 1 is weight, you can lower or even raise the number to get different results. You can use any number of extra-networks and mix them in any proportion.
+For Loras and Hypernetworks it's a bit more interesting. The syntax is as follows: `<lora:name:1>`, `<hypernet:name:1>`. Name is the name of your file without extension. 1 is weight, you can lower or even raise the number to get different results. You can use any number of extra-networks and mix them in any proportion.
 
 In Stable Houdini you can just copy and paste them to your prompt, or in SD Prompt node open the Extra Networks foldout, choose the desired extra-network and press the Plus icon on the right. It will add the selected network to your prompt with the right syntax. After that you can even animate the weight using the Custom value property.
 
