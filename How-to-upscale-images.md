@@ -1,0 +1,32 @@
+1. If you're using text2image mode, tick the Hires fix checkbox. 
+After the image finished generating, Hires fix will upscale it with the chosen upscaler and make another pass of image2image with the same prompt on this image to add minor details, that could be lost after the upscaling.
+
+I'd suggest to use relatively low denoising strength (0.1-0.35) to keep the overall image composition.
+Note that the resolution you can use here is limited by the amount of VRAM you have.
+
+![image](https://github.com/stassius/StableHoudini/assets/35260274/eb4416a7-1bb0-4d90-bc44-3164a60c2f92)
+
+2. You can use SD Upscale node. It gives you standard upscaler options from the Extras tab in Automatic1111 webui. This way you can reconstruct the Hires fix functionality - just add the SD Upscale and append with another SD Dream node in image2image mode with low denoising. To do this tick the Overwrite File Attribute checkbox.
+
+![image](https://github.com/stassius/StableHoudini/assets/35260274/a1f221fa-aa9d-403b-ac19-73f500aa4977)
+
+3. If your GPU has low VRAM, you can use Ultimate SD Upscale script. It will split your image to low-res tiles, scale them one by one and stitch the result back together. It obviously takes more time, but this way you can get a 4K image on 8Gb GPU.
+
+First generate your standard low-res image with SD Dream node. Put SD Prompt node before it to save the prompt for the next pass.
+
+Add an SD Script node, choose "ultimate sd upscale". Try next settings for 4096x4096 image from 512x512 generation.
+
+![image](https://github.com/stassius/StableHoudini/assets/35260274/82f2149d-fcae-4210-a326-3b37dc4bc4e4)
+![image](https://github.com/stassius/StableHoudini/assets/35260274/0f1acecf-6fd8-4c53-9895-0a0f97837533)
+
+Don't use Seams fix. You can try it if you got a noticeable grid-like pattern.
+
+After that append an SD Dream node in image2image mode. Use low denoising strength (0.12-0.2). Use upstream Attribute as the prompt source. Add one ControlNet. Preprocessor should be "none" and the model should be "control_v11_sd15_tile". 
+
+Here is the crop of the image upscaled to 4096x4096 this way.
+
+![image](https://github.com/stassius/StableHoudini/assets/35260274/22257e75-bb58-47f5-af3d-d2a4bcb44f19)
+
+Initial image:
+
+![lowres_0](https://github.com/stassius/StableHoudini/assets/35260274/63bd8f3f-d499-4be6-8d47-2149acbb9c69)
