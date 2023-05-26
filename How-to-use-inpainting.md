@@ -21,7 +21,7 @@ You can blur your mask.
 ## Which model to use?
 For the inpainting to take into account the shape of the mask, you have to use a checkpoint that ends with _inpainting. 
 
-Or, since the ControlNet 1.1 you can use whatever model you like. Just add a ControlNet, select Inpaint preprocessor and the control_v11p_sd15_inpaint model. Change Image Type to File and delete the filename, it should be emppty! After that ControlNet will use the mask you selected in the Images tab.
+Or, since the ControlNet 1.1 you can use whatever model you like. Just add a ControlNet, select Inpaint preprocessor and the control_v11p_sd15_inpaint model. Change Image Type to File and delete the filename, it should be empty! After that ControlNet will use the mask you selected in the Images tab.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/80f651a7-31dc-4553-96e9-fabad2e41302)
 
