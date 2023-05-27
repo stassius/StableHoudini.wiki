@@ -1,5 +1,5 @@
 ## What is prompt?
-Imagine a giant geographic map and you want to find the coordinates of a buried treasures (your perfect image). You start at the point with coordinates (0,0). Each word in your prompt says which direction and how far you should go from your current location. Some words have more weight, they can drastically change your direction, some of them refine your position a bit. If you fancy math, think of words in your prompt as vectors. Altering your prompt, adding new words, you can find any possible image on this map. Good luck in the treasure hunting!
+Imagine a giant geographic map and you want to find the coordinates of a buried treasures (your perfect image). You start at the point with coordinates (0,0). Each word in your prompt says which direction and how far you should go from your current location. Some words have more weight, they can drastically change your direction, some of them refine your position a bit. If you fancy math, think of words in your prompt as vectors. By altering your prompt, adding new words, you can find any possible image on this map. Good luck in the treasure hunting!
 
 ## How to compose prompts?
 There are many different resources on this topic. I would recommend reading this short "book": https://openart.ai/promptbook
