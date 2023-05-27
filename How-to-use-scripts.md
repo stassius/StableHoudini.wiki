@@ -5,9 +5,11 @@ Scripts are short code snippets that hijacks into the Stable Diffusion pipeline 
 
 
 ## How to install a script?
-Go to A1111 webui, Extensions/Available tab. Press the "Load from" button. It will show you a huge list of available extensions. Tick "script" filter if it's off. Now search for the script you want to install, press the "Install" button next to it. After installation go to the "Installed" tab and press "Apply and restart UI" button.
+Go to A1111 webui, Extensions/Available tab. Press the "Load from" button. It will show you a huge list of available extensions. Tick "script" filter if it's off. Now search for the script you want to install, press the "Install" button next to it. 
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/1701b9b0-06f0-4741-ad57-433cb30e376f)
+
+After installation is finished go to the "Installed" tab and press "Apply and restart UI" button.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/d359dbf7-c472-4990-b438-c9fd03c61a70)
 
