@@ -7,6 +7,14 @@ Note that the resolution you can use here is limited by the amount of VRAM you h
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/eb4416a7-1bb0-4d90-bc44-3164a60c2f92)
 
+This is my favorite method of getting a FullHD image. Remember, that the resolution should be dividable by 8. Put initial resolution like 960x544. Use the DreamShaper model, it lets you generate relatively hires images. Add Hires fix with R-Esrgan or ScuNet upscaler, factor of 2, and low denoising strength (0.2-0.35). After the generation you will get a 1920x1088 image with sharp details.
+
+Here is an example image I generated using this technique (right click - open image to see full-res):
+
+![00011-2179382355](https://github.com/stassius/StableHoudini/assets/35260274/74609bf7-03f2-4f9d-8b08-092ff46614a7)
+
+
+
 ## SD Upscale node
 You can use SD Upscale node. It gives you standard upscaler options from the Extras tab in Automatic1111 webui. This way you can reconstruct the Hires fix functionality - just add the SD Upscale and append with another SD Dream node in image2image mode with low denoising. To do this tick the Overwrite File Attribute checkbox.
 
