@@ -1,6 +1,9 @@
 ## What are scripts?
 Scripts are short code snippets that hijacks into the Stable Diffusion pipeline and can change the default behaviour. In Automatic1111 webui you can choose them from Dropdown lists in both text2image and image2image tabs.
 
+![image](https://github.com/stassius/StableHoudini/assets/35260274/41a4ec28-b48f-463b-a530-c3ad70c7e4e6)
+
+
 ## How to install a script?
 Go to A1111 webui, Extensions/Available tab. Press the "Load from" button. It will show you a huge list of available extensions. Tick "script" filter if it's off. Now search for the script you want to install, press the "Install" button next to it. After installation go to the "Installed" tab and press "Apply and restart UI" button.
 
