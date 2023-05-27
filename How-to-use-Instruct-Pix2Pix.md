@@ -10,12 +10,12 @@ Put your image to ControlNet, set the ControlNet preprocessor to "none" and mode
 
 ## Example
 
-### Initial image
+**Initial image**
 ![00951-3078209812](https://github.com/stassius/StableHoudini/assets/35260274/e836f279-1801-497f-8d4a-3a6f77e20b55)
 
-### Turn it into a drawing
+**Turn it into a drawing**
 ![Stable_Diffusion_Dream2_0](https://github.com/stassius/StableHoudini/assets/35260274/bef1de9d-9ff9-447a-88db-ee4482b52ef0)
 
-### Make it an evening scene brightly lit with fire
+**Make it an evening scene brightly lit with fire**
 ![Stable_Diffusion_Dream3_0](https://github.com/stassius/StableHoudini/assets/35260274/2bc0356a-b0dd-422f-bffa-bc191ac7cf5e)
 
