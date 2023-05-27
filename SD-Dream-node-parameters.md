@@ -82,4 +82,4 @@ https://github.com/stassius/StableHoudini/wiki/How-to-use-ControlNet
 Lets you choose URL this node works with. When it turned off, it will use the default value from the /hda/Config/Config.ini file
 
 ### Open result in external viewer
-Here you can send your generated image to an external programm as a command line argument.
+Here you can send your generated image to an external program as a command line argument.
