@@ -67,8 +67,9 @@ For example to get a sequence of a dog turning into a cat, use these values:
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/0c481f6d-92e3-4163-b4ca-1efccf367704)
 
-The result would be like this:
+The result would look like this:
 
-https://github.com/stassius/StableHoudini/assets/35260274/72ee09f7-2e10-448b-a2e1-f97c9615bbf2
+https://github.com/stassius/StableHoudini/assets/35260274/a3bb75a2-2f88-4f1e-b3d4-427941ffe741
+
 
 Alternatively you can use a Wedge node and create your own animated value there. Put it directly in the Value field without "Use Ramp".
