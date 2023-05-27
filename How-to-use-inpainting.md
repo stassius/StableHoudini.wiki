@@ -1,5 +1,5 @@
 ## What's inpainting?
-Inpainting is the process when you alter only a part of your image, usually respecting the shape of the mask. So if you paint a mask in form of a fish, it will generate a fish.
+Inpainting is the process when you alter only a part of your image, usually respecting the shape of the mask. So if you paint a fish-shaped mask, it will generate a fish.
 
 ## Set up
 To use inpainting, switch to image2image mode on the SD Dream node. In the Images tab tick the Use Mask checkbox. You'll get a new set of parameters.
