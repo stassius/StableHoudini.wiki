@@ -22,7 +22,7 @@ For example, emphasis. It lets you increase or decrease a weight of a word or gr
 It's a very important part of prompting. In Automatic webui you can select a word and press Ctrl+Up or Down to add the brackets and change the weight.
 
 ## How to use prompts in Stable Houdini?
-The easiest way is to add them directly on the SD Dream node when the Prompt Source is set to "Custom". But I suggest to switch it to the "Upstream attribute". This way you can read prompts from attributes: "prompt" for positive and "negprompt" for negative by default (you can change these names).
+The easiest way is to add them directly on the SD Dream node when the Prompt Source is set to "Custom". But I suggest to switch it to "Upstream attribute". This way you can read prompts from attributes: "prompt" for positive and "negprompt" for negative by default (you can change these names).
 There is a node called SD Prompt. It lets you compose your prompt and save it to the attribute.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/06bd3147-b727-4b83-b07e-35224ff9d6c6)
@@ -59,7 +59,7 @@ After that you can use them in your prompt by adding `@0` for the first one and 
 ## How to animate prompts?
 You can use a float Custom Value in order to animate weights of words or even Loras and Hypernetworks.
 
-In order to do this, add a Custom Value and tick Use Ramp. After that you can put `#0` to your prompt in order to get the numeric value from this ramp. The syntax is as follows: `#N` means reading the value number N. `#!N` means read this value and multyply it by -1.
+In order to do this, add a Custom Value and tick Use Ramp. After that you can put `#0` to your prompt in order to get the numeric value from this ramp. The syntax is as follows: `#N` means reading the value number N. `#!N` means read this value and multiply it by -1.
 
 The value from the ramp is sampled based on the Normalized time parameter. You should put an expression there, for example `@pdg_index/59` If you got 60 tasks it will be changed to a value between 0 and 1. Or you can tie this parameter to the number of tasks created by Generic Generator: `@pdg_index/(ch("../genericgenerator1/itemcount")-1)`
 
