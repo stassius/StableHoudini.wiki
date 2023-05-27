@@ -32,6 +32,7 @@ To add a negative prompt just change the Attribute name to "negprompt".
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/ba51003c-420a-41fc-9e42-b2158b265853)
 
+Note that you can add multi-line text here. All the carriage returns will be changed to spaces in the final prompt assembly process.
 You can chain SD Prompt nodes and the prompt string will append or prepend based on the Concatenation Type parameter. Prompts will be divided with the Separation symbol (comma by default).
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/d9438edd-ed3c-4655-92e0-beb9928ff1ef)
