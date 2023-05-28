@@ -21,6 +21,9 @@ For example, emphasis. It lets you increase or decrease a weight of a word or gr
 
 It's a very important part of prompting. In Automatic webui you can select a word and press Ctrl+Up or Down to add the brackets and change the weight.
 
+## Is there a limit to the prompt size?
+In the standard Stable Diffusion the prompt limit is 75 tokens. Token roughly equals to one word. But in A1111 there is no limit at all. Big prompts will be divided to 75-token chunks which will be processed together. There is even a special word `BREAK` to start a new chunk. Sometimes it could help with "color bleeding" effect, when different parts of your prompt start to influence each other.
+
 ## How to use prompts in Stable Houdini?
 The easiest way is to add them directly on the SD Dream node when the Prompt Source is set to "Custom". But I suggest to switch it to "Upstream attribute". This way you can read prompts from attributes: "prompt" for positive and "negprompt" for negative by default (you can change these names).
 There is a node called SD Prompt. It lets you compose your prompt and save it to the attribute.
