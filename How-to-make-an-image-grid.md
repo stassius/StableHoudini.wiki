@@ -35,7 +35,7 @@ Extra arguments (Custom Value):
 
 Cook node and you'll get captions under each image.
 
-Note that you need to manually delete the resulting image before cook. Right-click on the node, choose "Delete this node's output files...".
+Note that you need to manually delete the resulting image before recook. Right-click on the node, choose "Delete this node's output files...".
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/43cba0d3-9a73-4622-bda8-6d4fd719607b)
 
