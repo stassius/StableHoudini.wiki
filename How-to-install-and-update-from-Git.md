@@ -65,7 +65,7 @@ But there is a caveat. As I said Git thinks that you're a developer. And if you 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/0a838b9c-8608-4ff4-be1e-6d8d83a85c81)
 
 
-When we're talking about Automatic1111 or Stable Houdini, you don't really want to commit anything. So if you have changed files in the left panel, you have to Revert them to their initial state. 
+When we're talking about Automatic1111 or Stable Houdini, you don't really want to commit anything. So if you have the changed files in the left panel, you have to Revert them to their initial state. 
 
 If you want to save them you can copy them to another folder. When you're ready, right-click on a changed file (or you can select multiple files) and choose Discard changes. This will restore the initial state of these files from the last commit.
 
