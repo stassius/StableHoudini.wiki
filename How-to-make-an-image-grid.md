@@ -7,7 +7,7 @@ Grid is an image, composed of multiple images. You can add text overlays with in
 
 First you need to download and install ImageMagick, a free image-editing library: https://imagemagick.org/script/download.php
 
-Append your network with a WaitForAll node. It will wait for all the task to complete and gather them into one task. After it put an ImageMagick node. Set the output directory and cook it, you'll get a simple grid of all your incoming images.
+Append your network with a WaitForAll node. It will wait for all the tasks to complete and gather them into one task. After it put an ImageMagick node. Set the output directory and cook the node, you'll get a simple grid of all your incoming images.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/167490b5-74b0-441e-8b34-84b79f41eefd)
 
