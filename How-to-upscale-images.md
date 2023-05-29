@@ -29,6 +29,8 @@ You can use SD Upscale node. It gives you standard upscaler options from the Ext
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/a1f221fa-aa9d-403b-ac19-73f500aa4977)
 
+You can create quite a complex upscaling setup. For example, upscale with a lower scale factor first, append SD Dream to add details, than upscale with another node even more if your VRAM allows it.
+
 ## Ultimate SD Upscale
 If your GPU has low VRAM, you can use Ultimate SD Upscale script. It will split your image to low-res tiles, scale them one by one and stitch the result back together. It obviously takes more time, but this way you can get a 4K image on 8Gb GPU.
 
