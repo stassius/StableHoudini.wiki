@@ -1,3 +1,12 @@
+## Why can't I just generate a high resolution image?
+Most models were trained on relatively low-res pictures. So if you will try to generate an image with higher width or height you could get so called "cloning artifacts". Your objects will be cloned and people could have an extra head.
+
+![image](https://github.com/stassius/StableHoudini/assets/35260274/873ac8c1-4cfe-4115-b3e9-80d8cce96ae3)
+
+Some of the models could work with images of higher resolution. For example, DreamShaper can generate 960x544 images. Note that both width and height should be divisible by 8. 
+
+In order to get a crisp and detailed FullHD or 4K image you have to use some tricks.
+
 ## Hires fix
 If you're using text2image mode, tick the Hires fix checkbox. 
 After the image finished generating, Hires fix will upscale it with the chosen upscaler and make another pass of image2image with the same prompt on this image to add minor details, that could be lost after the upscaling.
