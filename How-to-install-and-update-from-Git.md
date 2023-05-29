@@ -5,29 +5,29 @@ Automatic1111, its extensions and Stable Houdini use Git for updating purposes. 
 
 
 ## Basic terms
-'Repository' or 'Repo' - is a container where all the files and folders are stored. 
+`Repository` or `Repo` - is a container where all the files and folders are stored. 
 
-'Remote' - remote server where your repo is stored. For example Github.
+`Remote` - remote server where your repo is stored. For example Github.
 
-'Local' - your local machine where the repo is cloned.
+`Local` - your local machine where the repo is cloned.
 
-'Clone' - process of creating a local copy of a repository. Think of it as "installation".
+`Clone` - process of creating a local copy of a repository. Think of it as "installation".
 
-'Fetch' - refresh remote files without installing them.
+`Fetch` - refresh remote files without installing them.
 
-'Pull' - process of updating your local copy from remote. Think of it as "updating".
+`Pull` - process of updating your local copy from remote. Think of it as "updating".
 
-'Branch' - is an independent version of the repo. For example I work in 'dev' branch and when everything is tested and ready, I merge it into the 'main' branch for everybody to pull.
+`Branch` - is an independent version of the repo. For example I work in `dev` branch and when everything is tested and ready, I merge it into the `main` branch for everybody to pull.
 
-'Merge' - when a developer merges together two branches. It could lead to 'Merge conflicts' when the same file was changed in both branches. The developer has to resolve the conflict by choosing which changes to keep.
+`Merge` - when a developer merges together two branches. It could lead to 'Merge conflicts' when the same file was changed in both branches. The developer has to resolve the conflict by choosing which changes to keep.
 
-'Discard' or 'Revert changes' - return the files to their initial state from the last commit.
+`Discard` or `Revert changes` - return the files to their initial state from the last commit.
 
-'Commit' - when a developer changes files in the repo and creates a new "checkpoint" with these changes.
+`Commit` - when a developer changes files in the repo and creates a new "checkpoint" with these changes.
 
-'Push' - process of uploading the committed files to the remote server.
+`Push` - process of uploading the committed files to the remote server.
 
-In different version control systems these terms could vary, for example in Plastic SCM 'Commit+Push' is called 'Check-in'.
+In different version control systems these terms could vary, for example in Plastic SCM `Commit+Push` is called `Check-in`.
 
 ## What to install first
 First you need to download and install Git: https://git-scm.com/downloads
@@ -35,7 +35,7 @@ From now on you can unlock your inner hackerman and work in command line. Altern
 
 ## How to clone a repo
 If you want to properly "install" repository on your computer, you need to clone it.
-On Github.com go to the "Code" foldout and copy the link with .git in the end.
+On Github.com go to the `"Code"` foldout and copy the link with .git in the end.
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/a7be351f-4b52-430c-bcac-d22796ee7aff)
 
