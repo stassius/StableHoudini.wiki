@@ -16,7 +16,7 @@ Note that the resolution you can use here is limited by the amount of VRAM you h
 
 ![image](https://github.com/stassius/StableHoudini/assets/35260274/eb4416a7-1bb0-4d90-bc44-3164a60c2f92)
 
-This is my favorite method of getting FullHD images. Remember, that the resolution should be dividable by 8. Put initial resolution like 960x544. Use the DreamShaper model, it lets you generate relatively hires images. Add Hires fix with R-Esrgan or ScuNet upscaler, factor of 2, and low denoising strength (0.2-0.35). After the generation you will get a 1920x1088 image with sharp details.
+This is my favorite method of getting FullHD images. Remember, that the resolution should be dividable by 8. Put initial resolution like 960x544. Use the DreamShaper model. On other models you may have to decrease the initial resolution. Add Hires fix with R-Esrgan or ScuNet upscaler, factor of 2, and low denoising strength (0.2-0.35). After the generation you will get a 1920x1088 image with sharp details.
 
 Here is an example image I generated using this technique (right click - open image to see full-res):
 
