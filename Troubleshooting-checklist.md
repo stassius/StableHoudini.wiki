@@ -1,7 +1,7 @@
 Before filing a bug report try this:
 
-1. Check if --api key is added to webui-user.bat
-2. Run Automatic1111 with webui-user.bat
+1. Check if --api key is added to webui-user.bat. If you're on Mac or Linux, it's webui-user.sh.
+2. Run Automatic1111 with webui-user.bat. If you're on Mac or Linux, it's webui-user.sh.
 3. Check if Automatic1111 works in browser
 4. Check if Houdini isn't blocked in firewall
 5. Make sure you're using the right default URL in /hda/Config/config.ini
