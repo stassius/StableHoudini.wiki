@@ -76,7 +76,7 @@ It has two sections: Settings with common settings and Kohya script area that wi
 Here you can choose a script to use. At the moment there are two: Lora - Easy and Lora - Medium. They have different amount of parameters. Start with the easy one.
 Once you selected the script, the new set of parameters appears.
 
-## Lora-easy parameters
+## Lora parameters
 ### Files
 - Existing LoRA to resume from. You can choose an existing file and continue training from it.
 - Use the dimensions from the existing LoRA. Only check it if you use the existing Lora. It will try to determine network Rank from it.
