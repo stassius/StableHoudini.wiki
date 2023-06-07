@@ -26,6 +26,9 @@ After that you're good to go. You can run the webui version of Kohya with gui-us
 In Houdini install the Stable Houdini toolset, and add an SD Trainer Kohya node to a Top network. After that config.ini in /hda/Config folder will be appended with a default path for Kohya. Edit this file and type in the real path to your Kohya_ss installation directory without quotes. Restart Houdini.
 Note that from Houdini you can only work with Kohya locally at the moment.
 
+![image](https://github.com/stassius/StableHoudini/assets/35260274/a1bcc66c-f854-40d2-99bc-8e90ff15b0ea)
+
+
 # Dataset Preparation
 Dataset is the most important part of the training process. "Garbage in - Garbage out" principle applies here. 
 Images should be clear and sharp. They should include variations of your subject or style. For example if you train on a person, you should include different camera angles, facial expressions, poses, backgrounds, clothes, lighting conditions. 
