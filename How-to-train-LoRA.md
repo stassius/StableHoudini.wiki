@@ -131,6 +131,7 @@ The total amount of steps will be printed in Houdini Console as "total optimizat
 `My advice: use 15-30 images, 100 repeats and one epoch. If the image count is lower, increase the number of repeats slightly.`
 
 # How to use LoRA
-Just put it into your prompt like this: `<lora:filename:1>`, where 1 is weight. Note, that most LoRAs work better when weight is lower than 1, try 0.7-0.9. 
+Just put it into your prompt like this: `<lora:filename:1>`, where 1 is weight. Note, that most LoRAs work better when weight is lower than 1, try 0.7-0.9. In Houdini you can add it from SD Prompt node.
+
 Also sometimes LoRAs require lower CFG scale, like 4-6 to get rid of artifacts and make the result closer to the dataset. Also, if you feel that the final image drifts from the dataset, add the instance word to your prompt, sometimes it helps.
 
