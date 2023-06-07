@@ -135,3 +135,13 @@ Just put it into your prompt like this: `<lora:filename:1>`, where 1 is weight. 
 
 Also sometimes LoRAs require lower CFG scale, like 4-6 to get rid of artifacts and make the result closer to the dataset. Also, if you feel that the final image drifts from the dataset, add the instance word to your prompt, sometimes it helps.
 
+# How to wedge LoRAs
+If you want to create LoRAs in bulk mode with different parameters, put down a Wedge node, choose Wedge count, add Wedge attribute with the proper type, choose Value list and add as many values as there are wedges in Wedge count. Append an SD Trainer Kohya node and put the name of the variable with `@` at the beginning, like this: `@lr`. Include `@pdg_index` in the filename, so all the files will have an unique name
+
+![image](https://github.com/stassius/StableHoudini/assets/35260274/cded6345-1668-4eee-aba7-7a5e3ee8ec68)
+
+Here, I wedged learning rate
+
+![image](https://github.com/stassius/StableHoudini/assets/35260274/6edf42a8-029f-4715-ab82-938dbc2afb31)
+
+After you cook the last node, you'll get three LoRAs on disk with different Learning rates.
